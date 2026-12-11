@@ -197,7 +197,7 @@ detection-emotions-faciales/
 
 ## 👤 Auteur
 
-**Tangou Ntchanga Yvan** · Université de Douala · 2026
+**Tangou Ntchanga Yvan** · Université de Douala · 2025
 
 ## 📄 Licence
 
